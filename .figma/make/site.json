@@ -1,0 +1,10 @@
+{
+  "description": "I can’t access the linked page. Share a brief summary or screenshot of the app, and I’ll write a concise description.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
